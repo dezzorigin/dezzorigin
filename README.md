@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="assets/lakeside.gif" alt="lakeside.py — summer, autumn & winter" width="100%" />
-  <sub>lakeside.py • running • 30 fps — after <a href="https://www.tiktok.com/@dwcminh.ascii/video/7714258313965227284">@dwcminh.ascii</a></sub>
+  <img src="assets/chat-banner.gif" alt="chat — stop, you're not good at it. but if i stop, i'll never be good." width="100%" />
+  <sub>chat-banner.py • running • like a real chat</sub>
 </div>
 
 <br>
@@ -27,23 +27,17 @@ Rust · Python · TypeScript · JavaScript · React · Next.js · Flutter · Jav
 
 ## how the header is made
 
-The GIF above is rendered by `lakeside.py` — a 96×72 coloured-ASCII grid. Same scene, three seasons crossfading summer → autumn → winter → summer, the swing rocking ±4°:
+The GIF above is rendered by `chat-banner.py` — 96 frames @ 8 fps, animated step by step like a real chat: typing dots, then the message types out char by char, then the ticks:
 
 ```python
-def season_palette(frame):
-    s = (frame / 16.0) % 3          # 16 frames per season
-    i, frac = int(s), s - int(s)
-    cur, nxt = SEASONS[i], SEASONS[(i + 1) % 3]
-    if frac > 0.6875:               # last 5 frames: crossfade
-        x = (frac - 0.6875) / 0.3125
-        x = x * x * (3 - 2 * x)     # smoothstep
-        return {k: lerp(PAL[cur][k], PAL[nxt][k], x) for k in PAL[cur]}
-    return dict(PAL[cur])
-
-theta = math.radians(4.0) * math.sin(2 * math.pi * frame / FRAMES)
+if 8 <= f < 16:                 # Other People is typing...
+    draw_dots(d, ...)
+elif f >= 16:                   # message types out, char by char
+    n = min(len(GREY_MSG), int((f - 16 + 1) * len(GREY_MSG) / 24))
+    d.text((x, y), GREY_MSG[:n], font=F_MSG, fill=TEXT)
 ```
 
-Full script: [`lakeside.py`](lakeside.py)
+Full script: [`chat-banner.py`](chat-banner.py)
 
 ## get in touch
 
