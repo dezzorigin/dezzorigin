@@ -1,59 +1,57 @@
 <div align="center">
-  <img src="assets/header.svg" alt="Nabil Header Banner" width="100%" />
+  <img src="assets/lakeside.gif" alt="lakeside.py — summer, autumn & winter" width="100%" />
+  <sub>lakeside.py • running • 30 fps — after <a href="https://www.tiktok.com/@dwcminh.ascii/video/7714258313965227284">@dwcminh.ascii</a></sub>
 </div>
 
 <br>
 
-<div align="center">
-  <img src="assets/ticker.svg" alt="Ticker" width="100%" />
-</div>
+# hi, i'm nabil
 
-<br><br>
+I'm a software engineer and founder. I built Regesit, an event registration platform with QR check-in, and SiBERSIH, an on-demand cleaning service in Banda Aceh. I work as a Software Engineer at Alignerr and lead marketing at MyAgents, an AI agent that writes and sends job applications. My focus is cybersecurity and applied AI.
 
-<div align="center">
-  <img src="assets/about.svg" alt="About Me" width="100%" />
-</div>
+## what i'm building
 
-<br><br>
+- [Regesit](https://regesit.com) — event registration platform with QR check-in
+- [SiBERSIH](https://sibersih.net) — on-demand cleaning service in Banda Aceh
+- [MyAgents](https://myagents.ai.id) — AI agent that writes and sends job applications
+- [Talbiya](https://talbiya.id) — umrah guide app
 
-<div align="center">
-  <img src="assets/projects.svg" alt="What I Work On" width="100%" />
-</div>
+## pinned
 
-<br><br>
+- [rapihword](https://github.com/dezzorigin/rapihword) — rapikan format makalah & skripsi DOCX otomatis, langsung di browser
+- [lokakos](https://github.com/dezzorigin/lokakos) — cari kos di Banda Aceh & Aceh Besar lewat peta, 208 kos nyata
 
-<div align="center">
-  <img src="assets/techstack.svg" alt="Tech Stack" width="100%" />
-</div>
+## stack
 
-<br><br>
+Rust · Python · TypeScript · JavaScript · React · Next.js · Flutter · Java · Go · SQL · Node.js · Docker · Linux · Cloudflare · Supabase · Neo4j · MongoDB
 
-<div align="center">
-  <img src="assets/activity.svg" alt="Engineering Activity" width="100%" />
-</div>
+## how the header is made
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" bgcolor="#0a0a0a">
-      <img src="https://raw.githubusercontent.com/dezzorigin/dezzorigin/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
-    </td>
-  </tr>
-</table>
+The GIF above is rendered by `lakeside.py` — a 96×72 coloured-ASCII grid. Same scene, three seasons crossfading summer → autumn → winter → summer, the swing rocking ±4°:
 
-<br><br>
+```python
+def season_palette(frame):
+    s = (frame / 16.0) % 3          # 16 frames per season
+    i, frac = int(s), s - int(s)
+    cur, nxt = SEASONS[i], SEASONS[(i + 1) % 3]
+    if frac > 0.6875:               # last 5 frames: crossfade
+        x = (frac - 0.6875) / 0.3125
+        x = x * x * (3 - 2 * x)     # smoothstep
+        return {k: lerp(PAL[cur][k], PAL[nxt][k], x) for k in PAL[cur]}
+    return dict(PAL[cur])
 
-<div align="center">
-  <img src="assets/contact.svg" alt="Get in Touch" width="100%" />
-</div>
+theta = math.radians(4.0) * math.sin(2 * math.pi * frame / FRAMES)
+```
 
-<br><br><br>
+Full script: [`lakeside.py`](lakeside.py)
 
-<div align="center">
-  <img src="assets/quote.svg" alt="Dialogue Quote" width="100%" />
-</div>
+## get in touch
 
-<br><br><br>
+- [LinkedIn](https://www.linkedin.com/in/nabilauliadika/)
+- [nabilauliadika.ai.id](https://www.nabilauliadika.ai.id)
+
+<br>
 
 <div align="center">
-  <img src="assets/footer.svg" alt="Footer Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/dezzorigin/dezzorigin/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
 </div>
