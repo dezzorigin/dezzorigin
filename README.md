@@ -11,23 +11,66 @@ I'm a software engineer and founder. I built Regesit, an event registration plat
 
 ## what i'm building
 
-- [Regesit](https://regesit.com) — event registration platform with QR check-in
-- [SiBERSIH](https://sibersih.net) — on-demand cleaning service in Banda Aceh
-- [MyAgents](https://myagents.ai.id) — AI agent that writes and sends job applications
-- [Talbiya](https://talbiya.id) — umrah guide app
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://regesit.com"><img src="assets/logos/regesit.png" width="64" height="64" alt="Regesit" /><br /><b>Regesit</b></a><br />
+      event registration platform with QR check-in
+    </td>
+    <td align="center" width="50%">
+      <a href="https://sibersih.net"><img src="assets/logos/sibersih.png" width="64" height="64" alt="SiBERSIH" /><br /><b>SiBERSIH</b></a><br />
+      on-demand cleaning service in Banda Aceh
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://myagents.ai.id"><img src="assets/logos/myagents.png" width="64" height="64" alt="MyAgents" /><br /><b>MyAgents</b></a><br />
+      AI agent that writes and sends job applications
+    </td>
+    <td align="center" width="50%">
+      <a href="https://talbiya.id"><img src="assets/logos/talbiya.png" width="64" height="64" alt="Talbiya" /><br /><b>Talbiya</b></a><br />
+      umrah guide app for travel agencies
+    </td>
+  </tr>
+</table>
 
 ## pinned
 
-- [rapihword](https://github.com/dezzorigin/rapihword) — rapikan format makalah & skripsi DOCX otomatis, langsung di browser
-- [lokakos](https://github.com/dezzorigin/lokakos) — cari kos di Banda Aceh & Aceh Besar lewat peta, 208 kos nyata
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/dezzorigin/rapihword"><img src="https://raw.githubusercontent.com/dezzorigin/rapihword/main/docs/screenshots/landing-desktop.png" width="100%" alt="rapihword" /></a><br />
+      <b><a href="https://github.com/dezzorigin/rapihword">rapihword</a></b> — rapikan format makalah &amp; skripsi DOCX otomatis, langsung di browser
+    </td>
+    <td width="50%">
+      <a href="https://github.com/dezzorigin/lokakos"><img src="https://raw.githubusercontent.com/dezzorigin/lokakos/main/docs/screenshots/02-peta-desktop.png" width="100%" alt="lokakos" /></a><br />
+      <b><a href="https://github.com/dezzorigin/lokakos">lokakos</a></b> — cari kos di Banda Aceh &amp; Aceh Besar lewat peta, 208 kos nyata
+    </td>
+  </tr>
+</table>
 
 ## stack
 
-Rust · Python · TypeScript · JavaScript · React · Next.js · Flutter · Java · Go · SQL · Node.js · Docker · Linux · Cloudflare · Supabase · Neo4j · MongoDB
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=rust,python,typescript,javascript,react,nextjs,flutter,java,go,nodejs,docker,linux,supabase,mongodb,neo4j,cloudflare&theme=dark" alt="stack" />
+</div>
 
-## how the header is made
+## by the numbers
 
-The GIF above is rendered by `chat-banner.py` — 96 frames @ 8 fps, animated step by step like a real chat: typing dots, then the message types out char by char, then the ticks:
+<div align="center">
+  <img src="assets/by-the-numbers.svg" width="100%" alt="by the numbers — 57 public repos, top languages by repo count" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/dezzorigin/dezzorigin/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
+</div>
+
+<details>
+<summary>how the header is made</summary>
+
+The GIF above is rendered by [`chat-banner.py`](chat-banner.py) — 96 frames @ 8 fps, animated step by step like a real chat: typing dots, then the message types out char by char, then the ticks.
 
 ```python
 if 8 <= f < 16:                 # Other People is typing...
@@ -37,15 +80,9 @@ elif f >= 16:                   # message types out, char by char
     d.text((x, y), GREY_MSG[:n], font=F_MSG, fill=TEXT)
 ```
 
-Full script: [`chat-banner.py`](chat-banner.py)
+</details>
 
 ## get in touch
 
-- [LinkedIn](https://www.linkedin.com/in/nabilauliadika/)
-- [nabilauliadika.ai.id](https://www.nabilauliadika.ai.id)
-
-<br>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/dezzorigin/dezzorigin/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nabilauliadika/)
+[![Website](https://img.shields.io/badge/nabilauliadika.ai.id-25d366?style=flat&logo=google-chrome&logoColor=white)](https://www.nabilauliadika.ai.id)
